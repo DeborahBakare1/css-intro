@@ -1,0 +1,9 @@
+*{padding: 0; 
+    margin: 0; 
+    box-sizing: border-box;}
+
+    form{background-color: rebeccapurple;
+    width:1000px ;
+    padding: 10px 20px;
+font-size: 15px;
+color: whitesmoke;}
